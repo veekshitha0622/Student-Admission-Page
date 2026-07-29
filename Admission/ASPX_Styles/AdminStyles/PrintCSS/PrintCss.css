@@ -1,0 +1,281 @@
+﻿body
+{
+	color: #797979;
+	background: #FFFFFF;
+	font-family: 'Ruda', sans-serif;
+	padding: 0px !important;
+	margin: 0px !important;
+	font-size:13px;
+}
+
+#wrapper
+{
+	color: rgb(2, 13, 14);
+	font-family: 'Ruda', sans-serif;
+	font-weight: bold;
+	width: 935px;
+	margin: 10px auto 10px auto;
+	padding: 10px 10px 10px 10px;
+}
+
+#wrapper img
+{
+    width: 363px;
+    height: 233px;
+    position: relative;
+    top: 0px;
+    left: 0px;
+}
+
+#wrapperAlm
+{
+	color: #69050D;
+	font-family: 'Ruda', sans-serif;
+	font-weight: bold;
+	width: 935px;
+	margin: 10px auto 10px auto;
+	padding: 10px 10px 10px 10px;
+}
+
+#wrapperAlm img
+{
+	width: 380px;
+    height: 540px;
+	position: relative;
+}
+img#ImageAll {
+       width: 100px;
+    height: 92px;
+}
+
+img#ImageAll1 {
+    width: 100px;
+    height:100px;
+}
+img#imageBarcode {
+    width: 151px;
+    height: 54px;
+}
+.btn
+{
+	margin: 0 auto  0 auto;
+	padding: 10px 0 0 180px; 
+}
+
+button
+{
+  font-family: Arial;
+  font-size: 13px;
+  font-weight: normal;
+  color: #000000;
+  text-decoration: none;
+  text-align: left;
+  background-color: #2ABEDB;
+  border: 1px solid #A7ADAD;
+  display: block;
+  padding: 10px 20px 10px 20px;
+  cursor: pointer;
+}
+
+button:hover
+{
+	outline:1px solid #2CBDDB;
+	background-color: #FFFFFF;
+}
+
+.ntitle
+{
+position: absolute;
+       top: 134px;
+    left: 581px;
+    width: 230px;
+    font-size: 9px;
+    color: #bf0fa8;
+    font-family: calibri;
+    font-weight: bolder;
+    font-style: italic;
+}
+
+.ititle
+{
+	    position: absolute;
+      top: 170px;
+    left: 613px;
+    font-size: 12px;
+}
+
+.etitle
+{
+	    position: absolute;
+         top: 225px;
+    left: 616px;
+    font-size: 11px;
+}
+.Kdatetitle
+{
+     position: absolute;
+   top: 261px;
+    left: 632px;
+    font-size: 10px;
+}
+.Barcdetitle
+{
+	       position: absolute;
+        top: 544px;
+    left: 711px;
+    font-size: 12px;
+}
+
+.ptitle
+{
+	    position: absolute;
+    top: 120px;
+    left: 729px;
+    font-size: 12px;
+}
+.Sxtitle
+{
+     position: absolute;
+          top: 151px;
+    left: 693px;
+    font-size: 12px;
+}
+.dobtitle
+{
+     position: absolute;
+      top: 153px;
+    left: 615px;
+    font-size: 9px;
+}
+.brantitle
+{
+     position: absolute;
+     top: 191px;
+    left: 616px;
+    font-size: 8px;
+}
+.stattitle
+{
+     position: absolute;
+     top: 209px;
+    left: 617px;
+    font-size: 8px;
+}
+
+
+.MemTyptitle
+{
+       position: absolute;
+    top: 110px;
+    left: 566px;
+       font-weight: 700;
+    font-size: 12px;
+    color: #E91E63;
+}
+@media print
+{
+	*
+	{
+		-webkit-print-color-adjust:exact;
+	}
+	
+	@page
+	{
+		size: landscape;
+		margin: 0mm;
+	}
+	img#ImageAll {
+    width: 90px;
+    height: 83px;
+	}
+	.ntitle
+	{
+		position: absolute;
+top: 98px;
+    left:430px;
+     width: 230px;
+    font-size: 8px;
+    color: #6B201A;
+    font-family: calibri;
+    font-weight: bolder;
+    font-style: italic;
+	}
+	
+	.ititle
+	{
+		position: absolute;
+	 top: 133px;
+    left: 464px;
+    font-size: 12px;
+	}
+	
+	.etitle
+	{
+		  position: absolute;
+     top: 190px;
+    left: 465px;
+   font-size: 11px;
+	}
+	.ptitle
+{
+	      position: absolute;
+ top: 84px;
+    left: 590px;
+    font-size: 12px;
+}
+.Sxtitle
+{
+        position: absolute;
+    top: 114px;
+    left: 536px;
+    font-size: 12px;
+}
+
+   .Kdatetitle
+{
+     position: absolute;
+   top: 226px;
+    left: 475px;
+    font-size: 10px;
+}
+
+.dobtitle
+{
+     position: absolute;
+
+   
+    top: 116px;
+    left: 463px;
+    font-size:8px;
+
+}
+
+.brantitle
+{
+     position: absolute;
+     top: 154px;
+    left: 465px;
+    font-size: 8px;
+}
+.stattitle
+{
+     position: absolute;
+     top: 172px;
+    left: 465px;
+    font-size: 8px;
+}
+
+.MemTyptitle
+{
+     position: absolute;
+              top: 73px;
+    left: 410px;
+    font-size: 12px;
+    color:#f15b4e;
+}
+	button
+	{
+		display: none;
+	}
+
+}

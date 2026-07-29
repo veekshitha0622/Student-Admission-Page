@@ -1,0 +1,485 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="PublicMasterPage.master.cs" Inherits="MasterPages_PublicMasterPage" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>Admission Management</title>
+    <link href="../ASPX_Styles/AdminStyles/css/bootstrap.css" rel="stylesheet" />
+    <link href="../ASPX_Styles/AdminStyles/css/font-awesome.css" rel="stylesheet" />
+    <script src="../ASPX_Styles/js/jquery-2.1.1.js"></script>
+     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel= "collage logo" href="../ASPX_Images/collage logo.png" />
+      <style type="text/css">
+        .btn-primary {
+              box-shadow:-16px 15px 19px -6px rgb(0 0 0 / 18%);
+            background-color: #beb4a2;
+            color: black;
+            border-width:2px;
+            border-color:#8f6921;
+        }
+
+        .Logout {
+            font-size: 1.2em;
+            padding-top: 15px;
+            padding-bottom: 15px;
+            color: #909094;
+        }
+
+            .Logout:hover {
+                color: white;
+                text-decoration: none;
+            }
+
+        body {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-size: 14px;
+            line-height: 1.42857143;
+            color: #0a0a0a !important;
+            background-color: #f5f5f5 !important;
+        }
+
+
+        @media (max-width:1680px) {
+            .ImgResp {
+                width: 25%;
+            }
+
+            .aligntext {
+                text-align: left !important;
+            }
+
+            .aligntext1 {
+                text-align: left !important;
+            }
+
+            .TextBox {
+                width: 10%;
+            }
+
+            .imgLogo {
+                width: 40%;
+            }
+
+            .RadioButtonWidth {
+                width: 417px;
+            }
+        }
+
+        @media (max-width:1440px) {
+            .ImgResp {
+                width: 25%;
+            }
+
+            .aligntext {
+                text-align: right !important;
+            }
+
+            .aligntext1 {
+                text-align: left !important;
+            }
+
+            .TextBox {
+                width: 70%;
+            }
+
+            .imgLogo {
+                width: 40%;
+            }
+
+            .RadioButtonWidth {
+                width: 417px;
+            }
+        }
+               @media (max-width: 10000px)
+        {
+
+            .aligntext
+            {
+                text-align: right;
+            }
+
+            .aligntext1
+            {
+                text-align: left;
+            }
+
+            .TextBox
+            {
+                width: 100%;
+            }
+        }
+        @media (max-width:1680px) {
+            .ImgResp {
+                width: 25%;
+            }
+
+            .aligntext {
+                text-align: right;
+            }
+
+            .aligntext1 {
+                text-align: left;
+            }
+
+            .TextBox {
+                width: 85%;
+            }
+
+            .imgLogo {
+                width: 40%;
+            }
+
+            .RadioButtonWidth {
+                width: 400px;
+            }
+        }
+
+        @media (max-width:1440px) {
+            .ImgResp {
+                width: 25%;
+            }
+
+            .aligntext {
+                text-align: right;
+            }
+
+            .aligntext1 {
+                text-align: left;
+            }
+
+            .TextBox {
+                width: 85%;
+            }
+
+            .imgLogo {
+                width: 40%;
+            }
+
+            .RadioButtonWidth {
+                width: 400px;
+            }
+        }
+        @media (max-width: 1366px) {
+            .ImgResp {
+                width: 25%;
+            }
+
+            .aligntext {
+                text-align: right !important;
+            }
+
+            .aligntext1 {
+                text-align: left !important;
+            }
+
+            .TextBox {
+                width: 80% !important;
+            }
+
+            .imgLogo {
+                width: 30%;
+            }
+
+            .RadioButtonWidth {
+                width: 417px;
+            }
+        }
+
+        @media (max-width: 1280px) {
+            .ImgResp {
+                width: 50%;
+            }
+
+            .aligntext {
+                text-align: right !important;
+            }
+
+            .aligntext1 {
+                text-align: left !important;
+            }
+
+            .TextBox {
+                width: 70%;
+            }
+
+            .imgLogo {
+                width: 40%;
+            }
+
+            .RadioButtonWidth {
+                width: 417px;
+            }
+        }
+
+        @media (max-width: 1080px) {
+            .ImgResp {
+                width: 50%;
+            }
+
+            .aligntext {
+                text-align: right !important;
+            }
+
+            .aligntext1 {
+                text-align: left !important;
+            }
+
+            .TextBox {
+                width: 70%;
+            }
+
+            .imgLogo {
+                width: 40%;
+            }
+
+            .RadioButtonWidth {
+                width: 417px;
+            }
+        }
+
+        @media (max-width: 1050px) {
+            .ImgResp {
+                width: 25%;
+            }
+
+            .aligntext {
+                text-align: right !important;
+            }
+
+            .aligntext1 {
+                text-align: left !important;
+            }
+
+            .TextBox {
+                width: 70%;
+            }
+
+            .imgLogo {
+                width: 40%;
+            }
+
+            .RadioButtonWidth {
+                width: 417px;
+            }
+        }
+
+        @media (max-width: 1024px) {
+            .ImgResp {
+                width: 25%;
+            }
+
+            .aligntext {
+                text-align: right !important;
+            }
+
+            .aligntext1 {
+                text-align: left !important;
+            }
+
+            .TextBox {
+                width: 70%;
+            }
+
+            .imgLogo {
+                width: 40%;
+            }
+
+            .RadioButtonWidth {
+                width: 417px;
+            }
+        }
+
+        @media (max-width: 991px) {
+            .ImgResp {
+                width: 25%;
+            }
+
+            .aligntext {
+                text-align: left !important;
+            }
+
+            .aligntext1 {
+                text-align: left !important;
+            }
+
+            .TextBox {
+                width: 32%;
+            }
+
+            .imgLogo {
+                width: 40%;
+            }
+
+            .RadioButtonWidth {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .ImgResp {
+                width: 25%;
+            }
+
+            .aligntext {
+                text-align: left !important;
+            }
+
+            .aligntext1 {
+                text-align: left !important;
+            }
+
+            .TextBox {
+                width: 70%;
+            }
+
+            .imgLogo {
+                width: 40%;
+            }
+        }
+
+        @media (max-width: 800px) {
+            .ImgResp {
+                width: 40%;
+            }
+
+            .aligntext {
+                text-align: left !important;
+            }
+
+            .aligntext1 {
+                text-align: left !important;
+            }
+
+            .TextBox {
+                width: 70%;
+            }
+
+            .imgLogo {
+                width: 70%;
+            }
+        }
+
+        @media (max-width: 360px) {
+            .ImgResp {
+                width: 50%;
+            }
+
+            .aligntext {
+                text-align: left !important;
+            }
+
+            .aligntext1 {
+                text-align: left !important;
+            }
+
+            .TextBox {
+                width: 100%;
+            }
+
+            .imgLogo {
+                width: 100%;
+            }
+        }
+
+        table.Admingridtable1 {
+            /*font-family:  'Montserrat' , 'Trebuchet MS' , sans-serif;*/
+            font-family: Calibri;
+            font-size: 13px;
+            font-weight: bold;
+            color: #333333;
+            border-width: 1px;
+            border-style: solid;
+            border-color: #0e60aa;
+            border-collapse: collapse;
+        }
+
+            table.Admingridtable1 th {
+                text-align: center;
+                border-width: 1px;
+                padding: 8px;
+                border-style: solid;
+                border-color: white;
+                font-size: 15px;
+                background-color: #0e60aa; /*rgb(26, 34, 38);  #f15b4e;*/
+                color: White;
+            }
+
+            table.Admingridtable1 td {
+                text-align: center;
+                border-width: 1px;
+                padding: 8px;
+                border-style: solid;
+                border-color: #0e60aa; /* #666666;*/
+                /*background-color: #ffffff;*/
+            }
+
+                table.Admingridtable1 td span {
+                    font-family: Calibri;
+                    font-size: 13px;
+                }
+
+        .ajax__calendar_container {
+            z-index: 1000;
+        }
+    </style>
+
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body style="background-color: #e3f2fd!important; background-size: cover">
+    <form id="form1" runat="server">
+    <div class="row">
+            
+                <%--<div class="col-md-12" style="background: linear-gradient(to right, #d17d98, #a64d79); padding: 20px; display: flex; align-items: center;">--%>
+
+                <!-- Logo aligned to the left with space on the left -->
+
+<%--                <div class="col-md-3" style="display: flex; align-items: center; padding: 0; margin: 0;">
+                    <img src="../ASPX_Images/collage logo.png"
+                        style="width: 200px; height: 200px; display: block; margin: 0 0 0 10px; padding: 0; border: none; outline: none; border-radius: 50%;" />
+                </div>--%>
+
+                <!-- Paragraph properly centered -->
+               <%-- <div class="col-md-9" style="flex-grow: 1; display: flex; align-items: center; justify-content: center; height: 80%;">
+                    <h1 style="font-size: 50pt; font-family: Arial; font-weight: bold; margin: 0">Campus-Connect</h1>
+                </div>--%>
+
+        <div class="col-md-12" style="background: linear-gradient(to right, #d17d98, #a64d79); padding: 20px; display: flex; align-items: center;">
+    <img src="../ASPX_Images/collage logo.png" alt="Logo"
+         style="height: 80px; width: 80px; border-radius: 50%; margin-right: 20px;" />
+    <div style="color: white;">
+        <h1 style="font-size: 30pt; font-family: 'Segoe UI', sans-serif; font-weight: 600; margin: 0;">
+            Campus-Connect
+        </h1>
+        <p style="margin: 0; font-size: 12pt; opacity: 0.8;">University State College</p>
+    </div>
+</div>
+
+            </div>
+        <%--</div>
+    <div>--%>
+        <asp:ContentPlaceHolder id="Header" runat="server"> </asp:ContentPlaceHolder>
+        <asp:ContentPlaceHolder ID="Body" runat="server"></asp:ContentPlaceHolder>
+        <asp:ContentPlaceHolder ID="Footer" runat="server"></asp:ContentPlaceHolder>
+        <div class="col-md-12" align="Center" style="background-color:black;color: yellow !important;padding:1px;" >
+          
+          
+            <p style="font-size:10pt;">
+    Admission Management@2025|Campus Connect|Designed By: Veekshitha|
+    <a href="AdminLogin.aspx" style="text-decoration:none; color:inherit;">AdminLogin</a> |
+   
+</p>
+
+           
+        </div>
+
+       
+    
+    </form>
+
+</body>
+</html>

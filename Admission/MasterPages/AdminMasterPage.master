@@ -1,0 +1,123 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="AdminMasterPage.master.cs" Inherits="MasterPages_AdminMasterPage" %>
+
+
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head id="Head1" runat="server">
+    <title>Campus-Connect | Admin Panel</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+        }
+
+        .sidebar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 220px;
+            height: 100vh;
+            background-color: #40189D;
+            padding-top: 20px;
+            color: #fff;
+        }
+
+        .sidebar h5 {
+            text-align: center;
+        }
+        .col-md-4 {
+            margin-left:5px;
+        }
+        .sidebar a {
+            color: #fff;
+            display: block;
+            padding: 10px 20px;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        .sidebar a:hover {
+            background-color: #495057;
+        }
+
+        .topbar {
+            background-color: #286565;
+            color: white;
+            padding: 10px 20px;
+            margin-left: 220px;
+        }
+
+        .main-content {
+            margin-left: 220px;
+            padding: 30px;
+            background-color: #f4f6f9;
+            min-height: 90vh;
+        }
+
+        footer {
+            text-align: center; 
+            background-color: #f0ac7c;
+            color: #0e0c0c;
+            padding: 10px;
+        }
+     
+    .gender-card {
+        margin-top: 0px !important; /* or a small value */
+    }
+    .ajax__calendar {
+    z-index: 9999 !important;
+    font-family: Arial;
+    font-size: 14px;
+}
+       .ajax__calendar_container {
+        z-index: 9999 !important;
+        position: absolute !important;
+    }
+        .Admingridtable1 {
+            width:100% !important;
+        }
+
+
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h5>Campus-Connect</h5>
+            <hr style="background-color: #6c757d;" />
+
+          
+            <a href="AdminHome.aspx"><i class="fas fa-home"></i> Home</a>
+            <a href="../WebPages/ViewOnlineApplication.aspx"><i class="fas fa-file-alt"></i> View Applications</a>
+            <a href="../WebPages/ViewPayment.aspx"><i class="fas fa-credit-card"></i> View Payments</a>
+            <a href="../WebPages/Report.aspx"><i class="fas fa-chart-bar"></i> Report</a>
+           <%-- <a href="../WebPages/Logout.aspx"><i class="fas fa-sign-out-alt"></i> Logout</a>--%>
+            <asp:LinkButton ID="lnkSidebarLogout" runat="server" CssClass="d-block text-white" OnClick="lnkSidebarLogout_Click"
+    OnClientClick="return confirm('Are you sure you want to logout?');">
+    <i class="fas fa-sign-out-alt"></i> Logout
+</asp:LinkButton>
+
+        </div>
+
+        <!-- Topbar -->
+        <div class="topbar">
+            Welcome, <asp:Label ID="lblAdminName" runat="server" Text="Admin"></asp:Label>!
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server" />
+        </div>
+
+        <!-- Footer -->
+        <footer>
+           <strong>© 2025 | Campus-Connect | All rights reserved.</strong>
+        </footer>
+    </form>
+</body>
+</html>

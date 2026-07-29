@@ -1,0 +1,131 @@
+/*=== team ===*/
+
+.our-team{
+    padding: 30px 15px 0px 15px;
+    background: #fcc049;
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+    border: 4px solid #2e171e;
+    border-radius: 19px;
+  }
+  .our-team .pic{
+    display: inline-block;
+    width: 150px;
+    height: 150px;
+    margin-bottom: 50px;
+    z-index: 1;
+    position: relative;
+  }
+  .our-team .pic:before{
+    content: "";
+    width: 100%;
+    height: 0;
+    border-radius: 50%;
+    background: #526538;
+    position: absolute;
+    bottom: 135%;
+    right: 0;
+    left: 0;
+    opacity: 0.2;
+    transform: scale(3);
+    transition: all 0.3s linear 0s;
+  }
+  .our-team:hover .pic:before{ height: 100%; }
+  .our-team .pic:after{
+    content: "";
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: #2e171e;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+  }
+  .our-team .pic img{
+    width: 100%;
+    height: auto;
+    border-radius: 50%;
+    transform: scale(1);
+    transition: all 0.9s ease 0s;
+  }
+  .our-team:hover .pic img{
+    box-shadow: 0 0 0 7px #ffffff;
+    transform: scale(0.8);
+  }
+  .our-team .team-content{ margin-bottom: 30px; }
+  .our-team .title{
+    font-size: 19px;
+    font-weight: 700;
+    color: #2e3d18;
+    letter-spacing: 1px;
+    text-transform: capitalize;
+    margin-bottom: 5px;
+  }
+  .our-team .post{
+    display: block;
+    font-weight: bold;
+    font-size: 15px;
+    color: #07498b;
+  
+  }
+  .our-team .post2{
+    display: block;
+    font-size: 12px;
+    color: #001224;
+    padding: 0% 5%;
+   
+  }
+  .our-team .social{
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    background: #0e3b8f;
+    position: absolute;
+    bottom: -100px;
+    left: 0;
+    transition: all 0.5s ease 0s;
+  }
+  .our-team:hover .social{ bottom: 0; }
+  .our-team .social li{ display: inline-block; }
+  .our-team .social li a{
+    display: block;
+    padding: 10px;
+    font-size: 17px;
+    color: #fff;
+    transition: all 0.3s ease 0s;
+  }
+  .our-team .social li a:hover{
+    color: #eb1768;
+    background: #f7f5ec;
+  }
+  
+  
+  
+  
+  
+  .widgetmobile p {
+  
+    margin-top:80px;
+  }
+  
+  
+  
+  /* -------------Media Query--------------*/
+  @media only screen and (max-width: 990px){
+    .our-team{ margin-bottom: 30px; }
+  }
+  
+  @media only screen and (max-width: 600px) {
+
+  
+    .widgetmobile p {
+  
+      margin-top:0px;
+    }
+  
+    .centerfoot {
+      float: center;
+    }
+  }

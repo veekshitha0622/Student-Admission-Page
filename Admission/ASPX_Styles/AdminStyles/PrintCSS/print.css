@@ -1,0 +1,299 @@
+@font-face
+{
+	font-family:Tahoma;
+	src: url(fonts/Tahoma.ttf);
+}
+
+body
+{
+	margin: 0 auto;
+	padding: 30px 0 30px 0;
+	width: 100%;
+	background: #FFFFFF;
+	line-height: 1.5em;
+	font-family: Arial;
+	font-weight: normal;
+	font-size: 13px;
+	color: #000000;
+}
+
+#wrapper
+{
+	margin: 10px 50px 10px 50px;
+	padding: 10px 10px 10px 10px; 
+	border: 1px solid #efefef;
+}
+
+.logo
+{
+	padding: 5px 0 5px 0;
+	border-bottom: 1px solid #000000; 
+}
+
+.logo strong
+{
+	font-family: Helvetica;
+	font-size: 22px;
+	font-weight: bold;
+	color: #00066B;
+	text-transform: uppercase;
+	text-decoration: none;
+	text-align: left;	
+	vertical-align: top;	
+	display: inline-block;
+	padding: 35px 5px 5px 5px;
+}
+
+button
+{
+  font-family: Arial;
+  font-size: 13px;
+  font-weight: normal;
+  color: #000000;
+  text-decoration: none;
+  text-align: left;
+  background-color: #2ABEDB;
+  border: 1px solid #A7ADAD;
+  display: block;
+  padding: 10px 20px 10px 20px;
+  cursor: pointer;
+}
+
+button:hover
+{
+	outline:1px solid #2CBDDB;
+	background-color: #FFFFFF;
+}
+
+h1
+{
+	font-family: Helvetica;
+	font-size: 24px;
+	font-weight: bold;
+	color: #000000;
+	text-decoration: none;
+	text-align: center;	
+	display: block;
+	padding: 2px 0 2px 0;
+}
+
+.note
+{
+	font-family: Helvetica;
+	font-size: 18px;
+	font-weight: bold;
+	color: #FF0000;
+	text-decoration: none;
+	text-align: left;	
+	display: inline-block;
+	padding: 2px 0 2px 0;
+}
+
+strong
+{
+	font-family: Helvetica;
+	font-size: 15px;
+	font-weight: bold;
+	color: #000000;
+	text-decoration: none;
+	text-align: left;	
+	display: block;
+	padding: 2px 0 2px 0;
+}
+
+.box
+{
+	font-family: Helvetica;
+	font-size: 16px;
+	font-weight: bold;
+	color: #000000;
+	text-decoration: none;
+	text-align: left;	
+	display: block;
+	padding: 2px 0 2px 0;
+	border: 1px solid #efefef;
+	width: 180px;
+}
+
+.spantag
+{
+	font-family: Helvetica;
+	font-size: 14px;
+	font-weight: lighter;
+	color: #000000;
+	text-decoration: none;
+	text-align: left;
+	text-transform: uppercase;
+	display: block;
+	padding: 2px 0 2px 0;
+}
+
+.pic
+{
+	width: 150px;
+	height: 180px;
+}
+
+tr td
+{
+	padding: 3px 3px 3px 3px;
+	margin: 0 auto 0 auto;
+}
+
+/**********************Print Css Starts Here**********************/
+@media print
+{
+	
+	@page
+	{
+		size: portrait;
+		margin: 0 auto 0 auto;
+	}
+	
+	body
+	{
+		margin: 0 auto 0 auto;
+		padding: 30px 30px 30px 30px;
+		background-color: #FFFFFF;
+		line-height: 1.5em;
+		font-family: Arial;
+		font-weight: normal;
+		font-size: 13px;
+		color: #000000;
+		width: 21cm;
+		height: 27.5cm;
+		box-shadow: 0px 0px 30px rgba(50, 50, 50, 0.75);
+	}
+	
+	#wrapper
+	{
+		margin: 10px 50px 10px 50px;
+		padding: 10px 10px 10px 10px; 
+		border: 1px solid #efefef;
+	}
+	
+	button
+	{
+	  font-family: Arial;
+	  font-size: 13px;
+	  font-weight: normal;
+	  color: #000000;
+	  text-decoration: none;
+	  text-align: left;
+	  background-color: #2ABEDB;
+	  border: 1px solid #A7ADAD;
+	  display: none;
+	  padding: 10px 20px 10px 20px;
+	  cursor: pointer;
+	}
+	
+	button:hover
+	{
+		outline:1px solid #2CBDDB;
+		background-color: #FFFFFF;
+	}
+	
+	h1
+	{
+		font-family: Helvetica;
+		font-size: 16px;
+		font-weight: bold;
+		color: #000000;
+		text-decoration: none;
+		text-align: center;	
+		display: block;
+		padding: 2px 0 2px 0;
+	}
+	
+	.note
+	{
+		font-family: Helvetica;
+		font-size: 14px;
+		font-weight: bold;
+		color: #FF0000;
+		text-decoration: none;
+		text-align: left;
+		display: inline-block;
+		padding: 2px 0 2px 0;
+	}
+	
+	.box
+	{
+		font-family: Helvetica;
+		font-size: 11px;
+		font-weight: bold;
+		color: #000000;
+		text-decoration: none;
+		text-align: left;	
+		display: block;
+		padding: 2px 0 2px 0;
+		border: 1px solid #efefef;
+		width: 145px;
+	}
+	
+	strong
+	{
+		font-family: Helvetica;
+		font-size: 13px;
+		font-weight: bold;
+		color: #000000;
+		text-decoration: none;
+		text-align: left;		
+		display: block;
+		padding: 1px 0 1px 0;
+    	line-height: 18px;
+	}
+	
+	.spantag
+	{
+		font-family: Helvetica;
+		font-size: 12px;
+		font-weight: lighter;
+		color: #000000;
+		text-decoration: none;
+		text-align: left;		
+		text-transform: uppercase;
+		display: block;
+		padding: 1px 0 1px 0;
+    	word-wrap: break-word;
+    	line-height: 18px;
+	}		
+	
+	.fw-note
+	{
+		font-family: Helvetica;
+		font-size: 13px;
+		font-weight: bold;
+		color: #000000;
+		text-decoration: none;
+		text-align: center;	
+		display: block;
+		padding: 1px 0 1px 0;
+	}
+	
+	.fw-spantag
+	{
+		font-family: Helvetica;
+		font-size: 11px;
+		font-weight: lighter;
+		color: #000000;
+		text-decoration: none;
+		text-align: center;
+		display: block;
+		padding: 1px 0 1px 0;
+    	word-wrap: break-word;
+	}
+	
+	.pic
+	{
+		width: 150px;
+		height: 180px;
+	}
+
+	tr td
+	{
+		padding: 3px 3px 3px 3px;
+		margin: 0 auto 0 auto;
+	}
+}
+/**********************Print Css Ends Here**********************/

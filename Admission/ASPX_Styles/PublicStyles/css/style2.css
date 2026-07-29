@@ -1,0 +1,74 @@
+/*----------------------------*/
+
+#text{
+    display:none;
+    }
+    .btn-container{
+      margin: auto;
+      height:44px;
+      width:150px;
+      
+    }
+    a:active{
+      color:#000000;
+    }
+    /*body{
+       background-color:aqua;
+    }*/
+    button{
+      user-select:none;
+      -webkit-user-select:none;
+      -moz-user-select:none;
+      -ms-user-select:none;
+      cursor:pointer;
+      border:none;
+      padding:10px;
+      font-size:18px;
+      background-color:#eea412;
+      color:rgb(0, 0, 0);
+      font-family:Arial, Helvetica, sans-serif;
+      box-sizing:border-box;
+      font-weight: bold;
+    
+    }
+    /*body{
+      font-family:'Raleway',monospace;
+      font-size:20px;
+      color:white;
+    }*/
+
+
+/*----------------------------*/
+
+
+
+.ambikaheader {
+background-image: url('../ASPXImages/bg-4.jpg');
+background-size: cover;
+padding-top: 10px;
+height: 90px;
+display: flex;
+align-items: center;
+justify-content: left;
+padding-left: 7%;
+}
+    
+.ambikaheader h2 {
+font-size: 2rem;
+display: inline;
+color: #ffffff;
+}
+
+
+
+
+
+@media only screen and (max-width: 600px) {
+
+  
+    .ambikaheader h2 {
+        font-size: 15px;
+        display: inline;
+        color: #ffffff;
+        }
+  }
